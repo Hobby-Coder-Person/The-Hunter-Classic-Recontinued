@@ -1,0 +1,135 @@
+{
+  "children": [
+    {
+      "UV0": [
+        0.0, 
+        0.0
+      ], 
+      "UV1": [
+        1.0, 
+        1.0
+      ], 
+      "angle_in_degrees": 0.0, 
+      "children": [], 
+      "class": "image", 
+      "color": [
+        255.0, 
+        255.0, 
+        255.0, 
+        255.0
+      ], 
+      "enabled": true, 
+      "event": "", 
+      "horiz_align": "left_align", 
+      "name": "objective_box_empty", 
+      "position": [
+        0.0, 
+        0.0
+      ], 
+      "script": "", 
+      "size": [
+        16.0, 
+        16.0
+      ], 
+      "texture": "gui_hunter_objective_unfinished.dds", 
+      "vert_align": "center_align", 
+      "visible": true
+    }, 
+    {
+      "UV0": [
+        0.0, 
+        0.0
+      ], 
+      "UV1": [
+        1.0, 
+        1.0
+      ], 
+      "angle_in_degrees": 0.0, 
+      "children": [], 
+      "class": "image", 
+      "color": [
+        255.0, 
+        255.0, 
+        255.0, 
+        0.0
+      ], 
+      "enabled": false, 
+      "event": "", 
+      "horiz_align": "left_align", 
+      "name": "objective_box_tick", 
+      "position": [
+        0.0, 
+        0.0
+      ], 
+      "script": "", 
+      "size": [
+        16.0, 
+        16.0
+      ], 
+      "texture": "gui_hunter_objective_finished.dds", 
+      "vert_align": "center_align", 
+      "visible": true
+    }, 
+    {
+      "children": [], 
+      "class": "text", 
+      "color": [
+        255.0, 
+        255.0, 
+        255.0, 
+        255.0
+      ], 
+      "enabled": true, 
+      "event": "", 
+      "font": "roboto_14", 
+      "horiz_align": "left_align", 
+      "leading": 0.0, 
+      "name": "objective_box_text", 
+      "parents_to_resize": 1, 
+      "position": [
+        24.0, 
+        0.0
+      ], 
+      "script": "", 
+      "size": [
+        354.0, 
+        16.0
+      ], 
+      "text": "[information]", 
+      "text_color": [
+        255.0, 
+        255.0, 
+        255.0, 
+        255.0
+      ], 
+      "text_horiz_align": "left_align", 
+      "text_vert_align": "center_align", 
+      "tracking": 0.0, 
+      "vert_align": "top_align", 
+      "visible": true
+    }
+  ], 
+  "class": "frame", 
+  "color": [
+    255.0, 
+    255.0, 
+    255.0, 
+    0.0
+  ], 
+  "enabled": false, 
+  "event": "", 
+  "horiz_align": "left_align", 
+  "name": "objective_box_frame", 
+  "position": [
+    32.0, 
+    128.0
+  ], 
+  "script": "gui_script_objective_box", 
+  "size": [
+    378.0, 
+    16.0
+  ], 
+  "texture": "gui_frame.dds", 
+  "vert_align": "top_align", 
+  "visible": true
+}

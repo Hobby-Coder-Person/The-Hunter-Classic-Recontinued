@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "theHunter Offline data mod, API v1",
+  "type": "object",
+  "required": ["patches"],
+  "properties": {
+    "apiVersion": {"const": 1},
+    "id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"},
+    "name": {"type": "string"},
+    "description": {"type": "string"},
+    "author": {"type": "string"},
+    "version": {"type": "string"},
+    "enabled": {"type": "boolean"},
+    "priority": {"type": "integer"},
+    "requires": {"$ref": "#/$defs/ids"},
+    "loadAfter": {"$ref": "#/$defs/ids"},
+    "conflicts": {"$ref": "#/$defs/ids"},
+    "patches": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path"],
+        "properties": {
+          "op": {"enum": ["set", "merge", "scale", "add", "remove", "test"], "default": "set"},
+          "path": {"type": "string", "minLength": 1},
+          "value": {},
+          "optional": {"type": "boolean", "default": false}
+        },
+        "allOf": [
+          {"if": {"required": ["op"], "properties": {"op": {"const": "remove"}}}, "else": {"required": ["value"]}},
+          {"if": {"required": ["op"], "properties": {"op": {"const": "merge"}}}, "then": {"properties": {"value": {"type": "object"}}}},
+          {"if": {"required": ["op"], "properties": {"op": {"const": "scale"}}}, "then": {"properties": {"value": {"type": "number"}}}}
+        ]
+      }
+    }
+  },
+  "$defs": {"ids": {"type": "array", "items": {"type": "string", "minLength": 1}}}
+}

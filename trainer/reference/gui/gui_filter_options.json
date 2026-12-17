@@ -1,0 +1,169 @@
+{
+  "children": [
+    {
+      "children": [
+        {
+          "children": [], 
+          "class": "text", 
+          "color": [
+            255.0, 
+            255.0, 
+            255.0, 
+            255.0
+          ], 
+          "enabled": true, 
+          "event": "", 
+          "font": "roboto_14", 
+          "horiz_align": "center_align", 
+          "leading": 0.0, 
+          "name": "filter_options_title_text", 
+          "parents_to_resize": 0, 
+          "position": [
+            0.0, 
+            0.0
+          ], 
+          "script": "", 
+          "size": [
+            320.0, 
+            24.0
+          ], 
+          "text": "[filters]", 
+          "text_color": [
+            255.0, 
+            255.0, 
+            255.0, 
+            255.0
+          ], 
+          "text_horiz_align": "center_align", 
+          "text_vert_align": "center_align", 
+          "tracking": 0.0, 
+          "vert_align": "top_align", 
+          "visible": true
+        }, 
+        {
+          "children": [], 
+          "class": "button", 
+          "color": [
+            255.0, 
+            255.0, 
+            255.0, 
+            255.0
+          ], 
+          "default_texture": "gui_button_black.dds", 
+          "enabled": true, 
+          "event": "gui_event_filter_next", 
+          "font": "roboto_14", 
+          "highlight_texture": "gui_button_orange.dds", 
+          "horiz_align": "right_align", 
+          "leading": 0.0, 
+          "name": "filter_options_next_button", 
+          "position": [
+            0.0, 
+            0.0
+          ], 
+          "script": "", 
+          "size": [
+            156.0, 
+            32.0
+          ], 
+          "text": "[next]", 
+          "text_color": [
+            255.0, 
+            255.0, 
+            255.0, 
+            255.0
+          ], 
+          "text_horiz_align": "center_align", 
+          "text_vert_align": "center_align", 
+          "tracking": 0.0, 
+          "vert_align": "bottom_align", 
+          "visible": true
+        }, 
+        {
+          "children": [], 
+          "class": "button", 
+          "color": [
+            255.0, 
+            255.0, 
+            255.0, 
+            255.0
+          ], 
+          "default_texture": "gui_button_black.dds", 
+          "enabled": true, 
+          "event": "gui_event_filter_prev", 
+          "font": "roboto_14", 
+          "highlight_texture": "gui_button_orange.dds", 
+          "horiz_align": "left_align", 
+          "leading": 0.0, 
+          "name": "filter_options_previous_button", 
+          "position": [
+            0.0, 
+            0.0
+          ], 
+          "script": "", 
+          "size": [
+            156.0, 
+            32.0
+          ], 
+          "text": "[previous]", 
+          "text_color": [
+            255.0, 
+            255.0, 
+            255.0, 
+            255.0
+          ], 
+          "text_horiz_align": "center_align", 
+          "text_vert_align": "center_align", 
+          "tracking": 0.0, 
+          "vert_align": "bottom_align", 
+          "visible": true
+        }
+      ], 
+      "class": "frame", 
+      "color": [
+        255.0, 
+        255.0, 
+        255.0, 
+        255.0
+      ], 
+      "enabled": true, 
+      "event": "", 
+      "horiz_align": "center_align", 
+      "name": "filter_options_frame", 
+      "position": [
+        0.0, 
+        0.0
+      ], 
+      "script": "", 
+      "size": [
+        320.0, 
+        64.0
+      ], 
+      "texture": "gui_frame.dds", 
+      "vert_align": "top_align", 
+      "visible": true
+    }
+  ], 
+  "class": "window", 
+  "color": [
+    255.0, 
+    255.0, 
+    255.0, 
+    255.0
+  ], 
+  "enabled": false, 
+  "event": "", 
+  "horiz_align": "center_align", 
+  "name": "filter_options_base", 
+  "position": [
+    0.0, 
+    24.0
+  ], 
+  "script": "gui_script_filter_options", 
+  "size": [
+    320.0, 
+    64.0
+  ], 
+  "vert_align": "top_align", 
+  "visible": true
+}

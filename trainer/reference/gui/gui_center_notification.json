@@ -1,0 +1,156 @@
+{
+  "children": [
+    {
+      "children": [
+        {
+          "children": [], 
+          "class": "text", 
+          "color": [
+            255.0, 
+            255.0, 
+            255.0, 
+            255.0
+          ], 
+          "enabled": true, 
+          "event": "", 
+          "font": "roboto_18", 
+          "horiz_align": "center_align", 
+          "leading": 0.0, 
+          "name": "gui_center_notification_small_text", 
+          "parents_to_resize": 1, 
+          "position": [
+            0.0, 
+            0.0
+          ], 
+          "script": "", 
+          "size": [
+            256.0, 
+            48.0
+          ], 
+          "text": "[information]", 
+          "text_color": [
+            255.0, 
+            255.0, 
+            255.0, 
+            255.0
+          ], 
+          "text_horiz_align": "center_align", 
+          "text_vert_align": "center_align", 
+          "tracking": 0.0, 
+          "vert_align": "center_align", 
+          "visible": true
+        }
+      ], 
+      "class": "frame", 
+      "color": [
+        255.0, 
+        255.0, 
+        255.0, 
+        255.0
+      ], 
+      "enabled": false, 
+      "event": "", 
+      "horiz_align": "center_align", 
+      "name": "gui_center_notification_small", 
+      "position": [
+        0.0, 
+        128.0
+      ], 
+      "script": "", 
+      "size": [
+        256.0, 
+        48.0
+      ], 
+      "texture": "gui_frame.dds", 
+      "vert_align": "top_align", 
+      "visible": true
+    }, 
+    {
+      "children": [
+        {
+          "children": [], 
+          "class": "text", 
+          "color": [
+            255.0, 
+            255.0, 
+            255.0, 
+            255.0
+          ], 
+          "enabled": true, 
+          "event": "", 
+          "font": "roboto_18", 
+          "horiz_align": "center_align", 
+          "leading": 0.0, 
+          "name": "gui_center_notification_large_text", 
+          "parents_to_resize": 1, 
+          "position": [
+            0.0, 
+            0.0
+          ], 
+          "script": "", 
+          "size": [
+            512.0, 
+            48.0
+          ], 
+          "text": "[information]", 
+          "text_color": [
+            255.0, 
+            255.0, 
+            255.0, 
+            255.0
+          ], 
+          "text_horiz_align": "center_align", 
+          "text_vert_align": "center_align", 
+          "tracking": 0.0, 
+          "vert_align": "center_align", 
+          "visible": true
+        }
+      ], 
+      "class": "frame", 
+      "color": [
+        255.0, 
+        255.0, 
+        255.0, 
+        255.0
+      ], 
+      "enabled": false, 
+      "event": "", 
+      "horiz_align": "center_align", 
+      "name": "gui_center_notification_large", 
+      "position": [
+        0.0, 
+        128.0
+      ], 
+      "script": "", 
+      "size": [
+        512.0, 
+        48.0
+      ], 
+      "texture": "gui_frame.dds", 
+      "vert_align": "top_align", 
+      "visible": true
+    }
+  ], 
+  "class": "window", 
+  "color": [
+    255.0, 
+    255.0, 
+    255.0, 
+    0.0
+  ], 
+  "enabled": false, 
+  "event": "", 
+  "horiz_align": "center_align", 
+  "name": "gui_center_notification", 
+  "position": [
+    0.0, 
+    128.0
+  ], 
+  "script": "gui_script_center_notification", 
+  "size": [
+    512.0, 
+    48.0
+  ], 
+  "vert_align": "top_align", 
+  "visible": true
+}

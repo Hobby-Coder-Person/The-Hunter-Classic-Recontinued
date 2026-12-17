@@ -1,0 +1,172 @@
+theHunter Classic - Offline
+===========================
+
+This app lets you keep playing theHunter Classic on your own PC after the
+official servers close on 11 November 2026. Your hunts run on your PC exactly
+as they always did; this app answers the questions the game used to ask the
+servers.
+
+
+WHAT YOU NEED
+-------------
+- Windows 10 or 11
+- theHunter Classic installed through Steam, and Steam signed in
+- Nothing else. Java and everything the app needs are included.
+
+
+FIRST TIME
+----------
+1. Unzip this folder somewhere you own, such as Documents or the Desktop.
+   (Not inside "Program Files" - the app keeps your hunters in its own folder.)
+
+2. Double-click "theHunter Offline.exe".
+
+   If Windows says "Windows protected your PC", click "More info" and then
+   "Run anyway". It says that because this free app isn't signed by a company,
+   not because anything is wrong.
+
+3. Press the big green "Play offline" button.
+
+   The first time, the app sets up your PC. Windows asks once:
+   "Do you want to allow this app to make changes to your device?" - click Yes.
+
+4. theHunter starts. Keep the app's window open while you play (you can
+   minimise it).
+
+After the first time it's just: open the app, press Play offline.
+
+
+YOUR CHOICES
+------------
+Hunter    Who you play as.
+          - "Starter hunter" comes with the game and works for everyone.
+          - Your own account appears here once you've saved it (see below).
+
+Reserve   Where you start. A reserve only has animals if they were saved while
+          the servers were still running. Reserves marked "no animals saved"
+          load, but they're empty.
+
+Gear      "Everything unlocked" gives you plenty of money, every species licence,
+          all boost packs and lots of ammo. "Exactly as saved" changes nothing.
+          Skills and weapon experience always stay as you earned them.
+          "Customise..." lets you pick each one.
+
+Mods      Optional changes, such as more animals. Tick the ones you want. Two
+          mods that can't work together switch each other off.
+
+Hunt      Time of day (dawn, morning, midday, afternoon, dusk, night),
+          clear weather, and how far away animals appear: 200 m (the game's
+          normal), 250 m or 300 m. A wider radius means more animals around
+          you at once. "Start where I was standing" puts you back where you
+          were when you last quit.
+
+Graphics  Window or fullscreen, resolution, texture/shadow/scene quality,
+          texture sharpness and anti-aliasing - or leave the game's own
+          settings alone. Blurry, smeared ground usually means low texture
+          sharpness: try x16.
+
+
+MORE...  (bottom of the window)
+-------------------------------
+Back up my hunters    Saves your hunters, saved reserves, settings and mods
+                      into one zip file. Keep it on a USB stick or cloud drive.
+Desktop shortcut      Puts "theHunter Offline" on your desktop.
+In-game trainer menu  Adds a free-fly camera and shortcuts inside the game.
+                      Open it in the game by pressing UP and DOWN together.
+Hunting assist        ESP and aim assist - see below.
+
+
+HUNTING ASSIST (ESP / AIM ASSIST) - OFFLINE ONLY
+------------------------------------------------
+ESP draws a box and the distance over every animal near you, through trees
+and hills. Aim assist turns your aim toward the nearest animal while you hold
+the aim key (right mouse button by default).
+
+  1. Press Play offline and wait until you are standing in the reserve.
+  2. Walk a few steps, then stand still for about 20 seconds - the assist
+     finds itself using the position the game reports.
+  3. More... > Hunting assist > Start.
+
+Run the game in a window (Graphics > Window). Nothing can draw over
+exclusive fullscreen.
+
+It only works offline: it refuses to start unless the game was started from
+this app against the offline server, so it can never be used against other
+players while the official servers are still running.
+
+
+SAVE YOUR OWN ACCOUNT (only until 11 November 2026)
+---------------------------------------------------
+Press "Save my account..." and follow the three steps:
+
+  1. Start recording - Windows asks for permission once.
+  2. Open Steam and play theHunter Classic normally. Sign in, go to any
+     reserve, wait until you can walk around, then quit. The app ticks off
+     your account and that reserve.
+     Then press "Visit the missing reserves for me" and the app collects the
+     other reserves' animals by itself (a few minutes each).
+  3. Finish - switches your PC back to offline play.
+
+This only reads your account; it never changes anything on it.
+
+IMPORTANT: the "data" folder now holds your saved account, including sign-in
+details. Back it up (copy the whole app folder to a USB stick or cloud drive),
+but don't share it with anyone.
+
+
+WHAT WORKS, AND WHAT DOESN'T (YET)
+----------------------------------
+Works:   solo hunting on every reserve whose animals were saved, your weapons,
+         clothing, dogs and equipment, and resuming where you stood.
+
+Doesn't: progress between hunts - kills, spent ammo and inventory changes
+         reset when you start the game again. Multiplayer, the store,
+         competitions, daily missions and photo uploads needed the servers.
+
+
+GOING BACK ONLINE
+-----------------
+Click "Play online again (undo setup)" at the bottom. It removes everything the
+setup added. Your hunters and settings stay in this folder for next time.
+
+
+UNINSTALLING
+------------
+1. Open the app and click "Play online again (undo setup)".
+2. Delete this folder.
+
+
+IF SOMETHING GOES WRONG
+-----------------------
+The game opens and closes again
+    Make sure Steam is open and signed in, then press Play again. If your
+    antivirus warned about theHunter.exe, allow it.
+
+The game sits on "connecting" for ever
+    Close the game. In the app click "Advanced tools", then "Repair setup...",
+    and play again.
+
+"Another program is in the way"
+    Something else is using the network ports the app needs. The app tells you
+    which program; close it while you play. On some PCs it's Windows' own web
+    server (IIS) - the app explains how to switch it off.
+
+Your antivirus warns about the "hosts" file
+    That's the setup step. Allow it - it only points theHunter's server names
+    at this app. "Play online again" removes it.
+
+Nothing happens when I double-click the app
+    Make sure you unzipped the whole folder first (don't run it from inside the
+    zip), and that the "runtime" and "app" folders are next to the .exe.
+
+Still stuck?
+    Press "Problem report". It saves a text file and copies it to your
+    clipboard - paste it wherever you ask for help. It contains no passwords
+    or sign-in tokens.
+
+
+FOR TINKERERS
+-------------
+"Advanced tools" opens the full preservation window: protocol recording, LAN
+experiments, the client's own local mode, artwork mirroring and more. The
+toolkit's README.md, PROTOCOL.md and mods\README.md explain everything.

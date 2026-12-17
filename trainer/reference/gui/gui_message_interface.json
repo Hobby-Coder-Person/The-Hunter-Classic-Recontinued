@@ -1,0 +1,109 @@
+{
+  "UV0": [
+    0.0, 
+    0.0
+  ], 
+  "UV1": [
+    1.0, 
+    1.0
+  ], 
+  "angle_in_degrees": 0.0, 
+  "children": [
+    {
+      "UV0": [
+        0.0, 
+        0.0
+      ], 
+      "UV1": [
+        1.0, 
+        1.0
+      ], 
+      "angle_in_degrees": 0.0, 
+      "children": [], 
+      "class": "image", 
+      "color": [
+        255.0, 
+        255.0, 
+        255.0, 
+        255.0
+      ], 
+      "enabled": true, 
+      "event": "", 
+      "horiz_align": "center_align", 
+      "name": "message_interface_icon", 
+      "position": [
+        0.0, 
+        0.0
+      ], 
+      "script": "", 
+      "size": [
+        42.0, 
+        42.0
+      ], 
+      "texture": "gui_hunter_default_interact.dds", 
+      "vert_align": "center_align", 
+      "visible": true
+    }, 
+    {
+      "children": [], 
+      "class": "text", 
+      "color": [
+        255.0, 
+        255.0, 
+        255.0, 
+        255.0
+      ], 
+      "enabled": true, 
+      "event": "", 
+      "font": "roboto_14", 
+      "horiz_align": "right_align", 
+      "leading": 0.0, 
+      "name": "message_interface_text", 
+      "parents_to_resize": 0, 
+      "position": [
+        -58.0, 
+        0.0
+      ], 
+      "script": "", 
+      "size": [
+        350.0, 
+        48.0
+      ], 
+      "text": "Default Message", 
+      "text_color": [
+        255.0, 
+        255.0, 
+        255.0, 
+        255.0
+      ], 
+      "text_horiz_align": "right_align", 
+      "text_vert_align": "center_align", 
+      "tracking": 0.0, 
+      "vert_align": "center_align", 
+      "visible": true
+    }
+  ], 
+  "class": "image", 
+  "color": [
+    255.0, 
+    255.0, 
+    255.0, 
+    0.0
+  ], 
+  "enabled": false, 
+  "event": "", 
+  "horiz_align": "right_align", 
+  "name": "message_interface_background", 
+  "position": [
+    0.0, 
+    0.0
+  ], 
+  "script": "", 
+  "size": [
+    48.0, 
+    48.0
+  ], 
+  "texture": "gui_hunter_piemenu_v2_button_off.dds", 
+  "vert_align": "bottom_align", 
+  "visible": true
+}

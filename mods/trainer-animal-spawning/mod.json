@@ -1,0 +1,54 @@
+{
+  "apiVersion": 1,
+  "id": "trainer-animal-spawning",
+  "name": "Trainer: more animals, bigger herds",
+  "description": "Three times as many animals on the reserve, and herds about twice as big. Loners such as foxes may turn up in pairs; your dogs are left alone.",
+  "author": "trainer",
+  "version": "1.1.0",
+  "enabled": false,
+  "priority": 20,
+  "conflicts": ["example-spawn-rates"],
+
+  "_comment": [
+    "What the engine does with these (theHunter.exe, game_version 2026081804):",
+    "",
+    "  populations[].groups[].males/females",
+    "      Head counts per species, parsed at connect (0x00501880) into the",
+    "      population table. They decide how many animals exist on the whole",
+    "      reserve - NOT how many appear near you. With 1.0.0's x8 a 22",
+    "      September session created about 180 animal records instead of the",
+    "      usual 50, yet the engine spawned only two of them near the player",
+    "      in four minutes. Bigger numbers here mostly fill a table.",
+    "  populations[].random_groups.*",
+    "      How herds are assembled (0x00501BA7). This is the part you see:",
+    "      when a herd spawns near you, these decide how many are in it.",
+    "",
+    "So 1.1.0 asks for less head count and more herd size:",
+    "  - x3 animals instead of x8.",
+    "  - Herd sizes are MULTIPLIED by 2 instead of forced to 6-30. 1.0.0 put",
+    "    solitary arctic foxes (1 per group) and polar bears (0/0/0) into",
+    "    herds of 30. Doubling keeps 0 at 0 and a loner's 1 at 2.",
+    "  - reserve -1 (the hunting-dog breeds) is left alone.",
+    "  - Removed spawn_license=1 and endangered=false: every population",
+    "    already has exactly those values, so they did nothing.",
+    "",
+    "Only species on the reserve you start on are affected: a reserve's",
+    "animals come with its saved world. Species without random_groups (moose,",
+    "hares) get the extra head count only.",
+    "",
+    "To target one species instead of every one:",
+    "    populations[animal=moose].groups[*].males"
+  ],
+
+  "patches": [
+    { "op": "scale", "path": "populations[reserve!=-1].groups[*].males",   "value": 3, "optional": true },
+    { "op": "scale", "path": "populations[reserve!=-1].groups[*].females", "value": 3, "optional": true },
+
+    { "op": "scale", "path": "populations[reserve!=-1].random_groups.males",                "value": 2, "optional": true },
+    { "op": "scale", "path": "populations[reserve!=-1].random_groups.females",              "value": 2, "optional": true },
+    { "op": "scale", "path": "populations[reserve!=-1].random_groups.average_group_size",   "value": 2, "optional": true },
+    { "op": "scale", "path": "populations[reserve!=-1].random_groups.max_group_size",       "value": 2, "optional": true },
+    { "op": "scale", "path": "populations[reserve!=-1].random_groups.max_males_in_group",   "value": 2, "optional": true },
+    { "op": "scale", "path": "populations[reserve!=-1].random_groups.max_females_in_group", "value": 2, "optional": true }
+  ]
+}

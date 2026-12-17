@@ -1,0 +1,71 @@
+{
+  "UV0": [
+    0.0, 
+    0.0
+  ], 
+  "UV1": [
+    1.0, 
+    1.0
+  ], 
+  "angle_in_degrees": 0.0, 
+  "children": [
+    {
+      "UV0": [
+        0.0, 
+        0.0
+      ], 
+      "UV1": [
+        1.0, 
+        1.0
+      ], 
+      "angle_in_degrees": 0.0, 
+      "children": [], 
+      "class": "image", 
+      "color": [
+        255.0, 
+        255.0, 
+        255.0, 
+        255.0
+      ], 
+      "enabled": true, 
+      "event": "", 
+      "horiz_align": "center_align", 
+      "name": "balance_marker", 
+      "position": [
+        0.0, 
+        -4.0
+      ], 
+      "script": "", 
+      "size": [
+        32.0, 
+        32.0
+      ], 
+      "texture": "gui_hunter_balance_arrow.dds", 
+      "vert_align": "bottom_align", 
+      "visible": true
+    }
+  ], 
+  "class": "image", 
+  "color": [
+    255.0, 
+    255.0, 
+    255.0, 
+    255.0
+  ], 
+  "enabled": false, 
+  "event": "", 
+  "horiz_align": "center_align", 
+  "name": "balance_image", 
+  "position": [
+    0.0, 
+    -128.0
+  ], 
+  "script": "gui_script_balance", 
+  "size": [
+    256.0, 
+    64.0
+  ], 
+  "texture": "gui_hunter_balance_bar.dds", 
+  "vert_align": "bottom_align", 
+  "visible": true
+}

@@ -1,0 +1,97 @@
+{
+  "children": [
+    {
+      "UV0": [
+        0.0, 
+        0.0
+      ], 
+      "UV1": [
+        1.0, 
+        1.0
+      ], 
+      "angle_in_degrees": 0.0, 
+      "children": [], 
+      "class": "image", 
+      "color": [
+        255.0, 
+        255.0, 
+        255.0, 
+        255.0
+      ], 
+      "enabled": true, 
+      "event": "", 
+      "horiz_align": "left_align", 
+      "name": "pending_background", 
+      "position": [
+        0.0, 
+        0.0
+      ], 
+      "script": "", 
+      "size": [
+        64.0, 
+        64.0
+      ], 
+      "texture": "gui_hunter_piemenu_v2_button_off.dds", 
+      "vert_align": "top_align", 
+      "visible": true
+    }, 
+    {
+      "UV0": [
+        0.0, 
+        0.0
+      ], 
+      "UV1": [
+        1.0, 
+        1.0
+      ], 
+      "angle_in_degrees": 0.0, 
+      "children": [], 
+      "class": "image", 
+      "color": [
+        255.0, 
+        255.0, 
+        255.0, 
+        255.0
+      ], 
+      "enabled": true, 
+      "event": "", 
+      "horiz_align": "left_align", 
+      "name": "pending_wheel", 
+      "position": [
+        0.0, 
+        0.0
+      ], 
+      "script": "", 
+      "size": [
+        64.0, 
+        64.0
+      ], 
+      "texture": "gui_hunter_loadscreen_progress.dds", 
+      "vert_align": "top_align", 
+      "visible": true
+    }
+  ], 
+  "class": "window", 
+  "color": [
+    255.0, 
+    255.0, 
+    255.0, 
+    255.0
+  ], 
+  "depth": 10, 
+  "enabled": false, 
+  "event": "", 
+  "horiz_align": "right_align", 
+  "name": "pending_base", 
+  "position": [
+    0.0, 
+    0.0
+  ], 
+  "script": "gui_script_pending", 
+  "size": [
+    64.0, 
+    64.0
+  ], 
+  "vert_align": "top_align", 
+  "visible": true
+}

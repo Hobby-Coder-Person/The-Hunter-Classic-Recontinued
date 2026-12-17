@@ -1,0 +1,22 @@
+[req]
+distinguished_name = dn
+x509_extensions = v3
+prompt = no
+[dn]
+CN = theHunter Offline Emulator
+[v3]
+basicConstraints = critical,CA:FALSE
+keyUsage = critical,digitalSignature,keyEncipherment
+extendedKeyUsage = serverAuth
+subjectAltName = @alt
+[alt]
+DNS.1 = thehunter.com
+DNS.2 = *.thehunter.com
+DNS.3 = thehunterbeta.com
+DNS.4 = *.thehunterbeta.com
+DNS.5 = thehunterdev.com
+DNS.6 = *.thehunterdev.com
+DNS.7 = huntoffline.test
+DNS.8 = *.huntoffline.test
+DNS.9 = localhost
+IP.1  = 127.0.0.1

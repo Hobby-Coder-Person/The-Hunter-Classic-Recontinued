@@ -1,0 +1,48 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Set up Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build Java and run all 5 Java test suites
+        shell: cmd
+        run: java\test.cmd
+
+      - name: Run Python trainer test suites
+        shell: cmd
+        run: |
+          python -B trainer\tools\test_load.py
+          python -B trainer\tools\test_schema.py
+          python -B trainer\tools\test_remote.py
+
+      - name: Verify no private certificates or account snapshots are tracked
+        shell: pwsh
+        run: |
+          $forbidden = git ls-files | Where-Object {
+            $_ -match '\.(key|p12|crt|pem|csr|srl|exe|dll|class|jar)$' -or
+            $_ -match '^data/(capture|reserves|static/[^R]|responses/[^R]|profiles|json_connect_results)'
+          }
+          if ($forbidden) {
+            Write-Error "Forbidden private or binary files tracked in git:`n$($forbidden -join "`n")"
+            exit 1
+          }
+          Write-Host "Privacy and hygiene check passed."

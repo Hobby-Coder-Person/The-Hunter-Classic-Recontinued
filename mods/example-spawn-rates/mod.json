@@ -1,0 +1,33 @@
+{
+  "apiVersion": 1,
+  "id": "example-spawn-rates",
+  "name": "Example: double the animals",
+  "description": "Twice as many of every wild species on the reserve. Herd sizes stay as they are.",
+  "author": "toolkit example",
+  "version": "1.1.0",
+  "enabled": false,
+  "conflicts": ["trainer-animal-spawning"],
+
+  "_comment": [
+    "A small example to copy. Populations arrive in the connect reply and",
+    "the engine parses the head counts into its population table",
+    "(theHunter.exe 0x00501880).",
+    "",
+    "Each entry in populations[] is one species on one reserve; groups[]",
+    "holds the head counts. reserve -1 holds the hunting-dog breeds, which",
+    "[reserve!=-1] skips. To target one species instead, name it:",
+    "    populations[animal=moose].groups[*].males",
+    "",
+    "Head count is how many animals exist on the reserve, not how many are",
+    "near you at once. For bigger herds you can see, the random_groups sizes",
+    "matter more - see trainer-animal-spawning.",
+    "",
+    "'scale' only changes numbers that are already there, so it can never",
+    "add fields the game did not send."
+  ],
+
+  "patches": [
+    { "op": "scale", "path": "populations[reserve!=-1].groups[*].males",   "value": 2, "optional": true },
+    { "op": "scale", "path": "populations[reserve!=-1].groups[*].females", "value": 2, "optional": true }
+  ]
+}

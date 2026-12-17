@@ -1,0 +1,70 @@
+{
+  "_README": [
+    "Signatures for theHunter.exe. Regenerate or extend with",
+    "    python ../../tools/find_signatures.py --skip 'CPlayer::Update'",
+    "",
+    "kind 'function' : pattern locates a function; payload is written over its",
+    "                  entry to make it return immediately. The payload is the",
+    "                  function's OWN return encoding, taken from its epilogue,",
+    "                  so the stack unwinds exactly as a real return would.",
+    "                  Never hand-write this - use --skip, which reads it.",
+    "kind 'offset'   : a field offset inside a struct. Not recoverable from the",
+    "                  binary alone; these are filled in by watching the running",
+    "                  process. Features needing an unfilled one report as",
+    "                  unavailable rather than reading arbitrary memory.",
+    "kind 'abs32'    : pattern locates an instruction; a 4-byte absolute address",
+    "                  is read from it at 'offset'.",
+    "kind 'string'   : located by a literal the build still carries.",
+    "",
+    "The entries carrying patterns below were verified against the 2020012301",
+    "client: each pattern matches exactly once in .text, and each payload was",
+    "read from that function's own epilogue."
+  ],
+
+  "player.wobble_fn": {
+    "kind": "function",
+    "pattern": "55 8B EC 83 E4 F8 83 EC 10 53 57 56 E8 ?? ?? ??",
+    "payload": "C2 04 00",
+    "note": "CPlayer::SetWobbleByWeaponSkill @ 0x00535A30 - weapon sway"
+  },
+
+  "player.vegetation_sound_fn": {
+    "kind": "function",
+    "pattern": "55 8B EC 83 E4 F8 6A FF 68 ?? ?? ?? ?? 64 A1 ?? ?? ?? ?? 50 83 EC 18 53 56 57 A1 ?? ?? ?? ?? 33 C4 50 8D 44 24 28 64 A3 ?? ?? ?? ?? 8B F9 C7 44 24 1C EC 92",
+    "payload": "C2 0C 00",
+    "note": "CPlayerSounds::UpdateVegetationSounds @ 0x00739F70 (game_version 2026110402) - the noise made moving through cover"
+  },
+
+  "player.local": { "kind": "abs32", "pattern": null, "offset": 0,
+    "note": "global holding the local CPlayer pointer" },
+  "player.position": { "kind": "offset", "value": null,
+    "note": "float[3] world position within CPlayer" },
+  "player.velocity": { "kind": "offset", "value": null,
+    "note": "float[3] velocity within CPlayer" },
+  "player.view_angles": { "kind": "offset", "value": null,
+    "note": "pitch/yaw within CPlayer, radians" },
+  "player.move_speed": { "kind": "offset", "value": null,
+    "note": "movement speed scalar within CPlayer" },
+  "player.noise_scale": { "kind": "offset", "value": null,
+    "note": "player noise multiplier within CPlayer" },
+
+  "weapon.current": { "kind": "abs32", "pattern": null, "offset": 0,
+    "note": "global holding the equipped CWeapon pointer" },
+  "weapon.mag_count": { "kind": "offset", "value": null,
+    "note": "rounds in magazine within CWeapon" },
+  "weapon.fire_delay_write": { "kind": "site", "pattern": null, "nop": 0,
+    "note": "instruction that re-arms the shot cooldown" },
+  "weapon.reload_trigger": { "kind": "site", "pattern": null, "nop": 0,
+    "note": "instruction that starts the reload state" },
+  "aim.transition_write": { "kind": "site", "pattern": null, "nop": 0,
+    "note": "instruction that advances the ADS transition timer" },
+
+  "animal.list": { "kind": "abs32", "pattern": null, "offset": 0,
+    "note": "CCreatureManager animal array base; CCreatureManager::Update is at 0x007CC510, start there" },
+  "animal.stride": { "kind": "offset", "value": null,
+    "note": "bytes between entries in the animal array" },
+  "animal.count": { "kind": "offset", "value": null,
+    "note": "live count, relative to animal.list" },
+  "animal.position": { "kind": "offset", "value": null,
+    "note": "float[3] world position within an animal entry" }
+}

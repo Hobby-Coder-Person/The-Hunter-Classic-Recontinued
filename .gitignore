@@ -1,0 +1,70 @@
+# Personal captured profiles and local account state - NEVER commit these
+data/json_connect_results.json
+data/json_connect_results.json.orig
+data/json_config.json
+data/session-state.json
+data/player-settings.properties
+data/powershell.path
+data/.launcher.lock
+data/*.bak
+data/*.tmp
+data/profiles/
+
+# Captured traffic, reserve worlds, mirrored CDN assets, and research outputs
+data/capture/
+data/preservation/
+data/research/
+data/reserves/
+data/static/*
+!data/static/README.txt
+data/responses/*
+!data/responses/README.txt
+
+# Runtime logs
+logs/*
+!logs/.gitkeep
+
+# Certificates are generated per machine and must NEVER be committed.
+# A shared CA private key in a public repo would allow anyone to impersonate
+# HTTPS sites to every user who trusted it.
+certs/*.key
+certs/*.crt
+certs/*.p12
+certs/*.csr
+certs/*.pem
+certs/*.bak
+certs/ca.srl
+
+# Build outputs & compiled artifacts (built via build.cmd or scripts/package_player.ps1)
+java/bin/
+java/test-bin/
+java/build-current/
+java/test-output/
+dist/
+/theHunter Offline.exe
+/app/
+/runtime/
+assist/hunter-assist.exe
+*.class
+*.jar
+
+# Private backups and obsolete local prototypes
+private-backups/
+python-legacy/
+
+# In-game trainer runtime artifacts (generated locally when playing)
+trainer/py/trainer/config.json
+trainer/py/trainer/trainer.log
+trainer/py/trainer/gui_capture/
+trainer/tools/symbols.json
+__pycache__/
+*.pyc
+*.pyo
+
+# OS & editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+.idea/
+.vscode/
+*.iml

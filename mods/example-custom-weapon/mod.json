@@ -1,0 +1,48 @@
+{
+  "apiVersion": 1,
+  "id": "example-custom-weapon",
+  "name": "Example: The Kept Rifle",
+  "description": "Turns the .243 bolt action into 'The Kept Rifle': a new name and description, lighter, and it accepts the long-range and Anschutz scopes.",
+  "author": "toolkit example",
+  "version": "1.1.0",
+  "enabled": false,
+
+  "_comment": [
+    "Weapons have two halves. inventory.infos[] is the definition the engine",
+    "parses at connect (theHunter.exe 0x004FA980): name, description, weight",
+    "and fitItems - the item ids it accepts (ammunition and scopes). The 3D",
+    "model, textures and handling live in game\\archives\\*.arc and are not",
+    "changed by any data mod.",
+    "",
+    "Names shown on screen come from a SECOND list, items_locale[], keyed by",
+    "item_id. 1.0.0 renamed only the definition, so nothing visible changed;",
+    "1.1.0 renames both. 1.0.0's fitItems was also identical to the rifle's",
+    "own list, and it handed out another copy of a rifle the profile already",
+    "had twice. Both are fixed or gone.",
+    "",
+    "fitItems below keeps the .243's own entries (scopes 2 and 3, ammo 10,",
+    "and 615/616/629, which this catalogue no longer lists) and adds the",
+    "rifle scopes 130, 167, 225, 889, 943 and",
+    "1146. A scope designed for another rifle may sit slightly off on this",
+    "model; remove its id if it looks wrong.",
+    "",
+    "item_id is the identity the engine keys everything off. Keep it pointing",
+    "at a weapon that exists (5 is the .243) - a new id has no model to draw.",
+    "The change applies to every .243 bolt action in your inventory."
+  ],
+
+  "patches": [
+    { "op": "merge", "path": "inventory.infos[item_id=5]",
+      "value": {
+        "name": "The Kept Rifle",
+        "variationName": "Preservation",
+        "description": "Built from what was left after the servers went dark. Chambered in .243 and lighter than the rifle it came from, with a rail that takes the long-range glass. It shoots exactly as it always did - because everything that mattered about it was always on your own machine.",
+        "weight": 2600,
+        "fitItems": [ 2, 3, 130, 167, 225, 889, 943, 1146, 615, 616, 629, 10 ]
+      }
+    },
+    { "op": "merge", "path": "items_locale[item_id=5]", "optional": true,
+      "value": { "name": "The Kept Rifle", "variationName": "Preservation" }
+    }
+  ]
+}
